@@ -1,0 +1,1 @@
+export const JWT_SECRET = String(process.env.JWT_SECRET);
